@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - LinkTree</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" id="theme-style" href="themes/soothing/skeleton-auto.css">
+    <link rel="stylesheet" id="theme-animations" href="themes/soothing/animations.css">
+    <link rel="stylesheet" id="theme-brands" href="themes/soothing/brands.css">
+    <link rel="stylesheet" id="theme-share" href="themes/soothing/share.button.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Theme Switcher -->
+    <div class="theme-switcher">
+        <button class="theme-toggle" onclick="toggleThemeMenu()">
+            <i class="fas fa-palette"></i> Themes
+        </button>
+        <div class="theme-menu" id="themeMenu">
+            <button onclick="changeTheme('soothing')">Soothing</button>
+            <button onclick="changeTheme('galaxy')">Galaxy</button>
+            <button onclick="changeTheme('aurora')">Aurora</button>
+            <button onclick="changeTheme('dawn')">Dawn</button>
+            <button onclick="changeTheme('polysleek')">PolySleek</button>
+            <button onclick="changeTheme('paperbold')">PaperBold</button>
+            <button onclick="changeTheme('minceraft')">Minceraft</button>
+            <button onclick="changeTheme('bean-soup')">Bean Soup</button>
+        </div>
+    </div>
+
+    <!-- Background canvas for PolySleek theme -->
+    <canvas class="background"></canvas>
+    
+    <!-- Stars for Galaxy theme -->
+    <div id="object1"></div>
+    <div id="object2"></div>
+    <div id="object3"></div>
+
+    <div class="container">
+        <!-- Profile Section -->
+        <div class="profile">
+            <img src="https://via.placeholder.com/150" alt="Profile Picture" class="avatar">
+            <h1 class="name">Your Name</h1>
+            <p class="bio">Design • Code • Create | Bringing ideas to life, one project at a time | Never settle</p>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="social-icons">
+            <a href="#" target="_blank" class="social-icon" aria-label="Twitter">
+                <i class="fab fa-twitter"></i>
+            </a>
+            <a href="#" target="_blank" class="social-icon" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" target="_blank" class="social-icon" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="#" target="_blank" class="social-icon" aria-label="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="#" target="_blank" class="social-icon" aria-label="YouTube">
+                <i class="fab fa-youtube"></i>
+            </a>
+        </div>
+
+        <!-- Links Section -->
+        <div class="links">
+            <a href="#" class="link-button" target="_blank">
+                <i class="fas fa-globe"></i>
+                <span>Website</span>
+            </a>
+            <a href="#" class="link-button" target="_blank">
+                <i class="fab fa-youtube"></i>
+                <span>YouTube Channel</span>
+            </a>
+            <a href="#" class="link-button" target="_blank">
+                <i class="fab fa-github"></i>
+                <span>GitHub Profile</span>
+            </a>
+            <a href="#" class="link-button" target="_blank">
+                <i class="fas fa-blog"></i>
+                <span>Blog</span>
+            </a>
+            <a href="#" class="link-button" target="_blank">
+                <i class="fas fa-envelope"></i>
+                <span>Contact Me</span>
+            </a>
+            <a href="#" class="link-button" target="_blank">
+                <i class="fas fa-cart-shopping"></i>
+                <span>Shop</span>
+            </a>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Your Name. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
